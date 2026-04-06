@@ -1,3 +1,11 @@
+---
+title: SQL Query Optimizer
+emoji: 🦀
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+---
 # SQL Query Optimizer OpenEnv
 
 ## Environment Description & Motivation
